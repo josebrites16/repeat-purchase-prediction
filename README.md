@@ -14,10 +14,11 @@ Group 37: José Brites, Rodrigo Gaspar and Vasco Leite.
 
 | Notebook | Sections of the brief | Approx. time |
 |---|---|---|
+| `notebooks/00_overview.ipynb` | Group member contribution, abstract, I. Business needs (text only) | - |
 | `notebooks/01_eda.ipynb` | II. Data exploration | < 1 min |
-| `notebooks/02_preprocessing.ipynb` | II. Preprocessing, III. Feature selection | TIME_02 |
+| `notebooks/02_preprocessing.ipynb` | II. Preprocessing, III. Feature selection | ~8 min |
 | `notebooks/03_modelling.ipynb` | III. Models and optimization, V. Deployment | ~15 min |
-| `notebooks/04_open_ended.ipynb` | IV. Open-ended: how long does the model last? | TIME_04 |
+| `notebooks/04_open_ended.ipynb` | IV. Open-ended: how long does the model last? | ~2 min |
 
 `notebooks/preprocessing.py` holds the final preparation and the evaluation helpers. The
 notebooks import it, so it must stay in the same folder as them.
