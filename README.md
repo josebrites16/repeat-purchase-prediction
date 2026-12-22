@@ -1,7 +1,8 @@
-# ML_project — 90-Day Repeat Purchase Prediction (Group 37)
+# 90-Day Repeat Purchase Prediction (Group 37)
 
 Predicts, for each purchase, whether the same customer buys again within the next 90 days
-(`repeat_purchase_90d`). Machine Learning homework and project 2026/2027, NOVA IMS.
+(`repeat_purchase_90d`). Machine Learning project 2026/2027, NOVA IMS.
+Group 37: José Brites, Rodrigo Gaspar and Vasco Leite.
 
 ## How to run
 
@@ -11,18 +12,19 @@ Predicts, for each purchase, whether the same customer buys again within the nex
 3. **Notebooks:** start Jupyter from the activated environment (`jupyter notebook`) and run
    them in this order:
 
-| Notebook | What it does | Approx. time |
+| Notebook | Sections of the brief | Approx. time |
 |---|---|---|
-| `notebooks/01_eda.ipynb` | Data exploration (task 1) | < 1 min |
-| `notebooks/02_preprocessing.ipynb` | Preprocessing and feature selection (tasks 2 and 3) | ~7 min |
-| `notebooks/03_modelling.ipynb` | Models, threshold, final model and submission (task 4) | ~10 min |
+| `notebooks/01_eda.ipynb` | II. Data exploration | < 1 min |
+| `notebooks/02_preprocessing.ipynb` | II. Preprocessing, III. Feature selection | TIME_02 |
+| `notebooks/03_modelling.ipynb` | III. Models and optimization, V. Deployment | ~15 min |
+| `notebooks/04_open_ended.ipynb` | IV. Open-ended: how long does the model last? | TIME_04 |
 
-`notebooks/preprocessing.py` holds the final preparation and the evaluation helpers. Notebooks
-02 and 03 import it, so it must stay in the same folder as the notebooks.
+`notebooks/preprocessing.py` holds the final preparation and the evaluation helpers. The
+notebooks import it, so it must stay in the same folder as them.
 
 ## Submissions
 
-`submissions/ML_Group_37_VersionXX.csv`, written by the last cell of notebook 03. The final
-submission is `ML_Group_37_Version08.csv` (default logistic regression, threshold 0.5).
-`VERSION` is set by hand, and the cell refuses to overwrite an existing file with different
-predictions.
+`submissions/ML_Group_37_VersionXX.csv`, written by the deployment section of notebook 03.
+The final model is a random forest (500 trees, `min_samples_leaf=26`, `max_features=0.3`,
+threshold 0.5) and the final submission is `ML_Group_37_Version09.csv`. `VERSION` is set by
+hand, and the cell refuses to overwrite an existing file with different predictions.
