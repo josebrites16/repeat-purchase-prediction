@@ -230,4 +230,3 @@ DROPPED_COLUMNS = ["Custo", "Total Bruto", "Total Imp_", "Total Liquido", "comme
            "purchase_count_180d", "purchase_count_30d", "purchase_count_365d", "random_noise",
            "spend_180d", "transport_method"]
 prepare_selected = prepare_without(DROPPED_COLUMNS)
-SELECT_FINAL = None             # no selector on top: the columns are already chosen
